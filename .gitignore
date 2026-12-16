@@ -1,0 +1,11 @@
+# Roblox place files (created by Studio, not source)
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+
+# Rojo / tooling
+*.sourcemap.json
+.DS_Store
+node_modules/
+*.log

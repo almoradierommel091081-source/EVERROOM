@@ -1,0 +1,4 @@
+# Toolchain for syncing EVERROOM into Roblox Studio.
+# Install Rokit (https://github.com/rojo-rbx/rokit), then run: rokit install
+[tools]
+rojo = "rojo-rbx/rojo@7.4.4"
